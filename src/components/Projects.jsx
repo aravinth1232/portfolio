@@ -30,9 +30,6 @@ const educations =[
   {name:"Senchola Technology Solutions", date:"January 2024-May 2024", domain: "Frontend Developer",mode:"Internship",
     project:[
     ]},
-  {name:"Shiash Info Solutions", date:"June 2023-August 2023", domain: "Java & MySQL",mode:"E-Learning",
-    project:[
-   ]},
 ]
 
 const Projects = () => {
