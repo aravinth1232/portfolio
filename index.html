@@ -1,25 +1,526 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Aravinth A.M — Full-stack developer portfolio"><title>Aravinth A.M | Full-Stack Developer</title><script src="https://cdn.tailwindcss.com"></script><script src="https://unpkg.com/lucide@latest"></script><style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap');
-:root{--ink:#172331;--muted:#647181;--blue:#294878;--paper:#f8f8f4}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}h1,h2,h3{font-family:Manrope,sans-serif}a,button{transition:all .2s}a:focus-visible,button:focus-visible{outline:3px solid #789ac9;outline-offset:4px}.wrap{max-width:1120px;margin:auto;padding-inline:24px}.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--blue)}.panel{background:white;border:1px solid #e1e5e8;border-radius:18px}.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid #e3e7eb;border-radius:9px;font-size:14px;background:#fafbfc}.chip svg{width:17px;height:17px;color:var(--blue)}.project:hover{border-color:#8da4c1;transform:translateY(-3px)}.navlink:hover,.textlink:hover{color:#294878;text-decoration:underline;text-underline-offset:5px}.hero-art{background:radial-gradient(circle at 85% 15%,#e1e9f3,transparent 55%),#edf0f3;position:relative;overflow:hidden}.hero-art:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#2948780c 1px,transparent 1px),linear-gradient(90deg,#2948780c 1px,transparent 1px);background-size:28px 28px}.reveal{transition:opacity .55s,transform .55s}.js .reveal:not(.shown){opacity:0;transform:translateY(16px)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,.reveal{transition:none!important}.js .reveal:not(.shown){opacity:1;transform:none}}
-</style></head><body>
-<header class="sticky top-0 z-50 bg-[#f8f8f4]/95 backdrop-blur border-b border-slate-200"><div class="wrap flex items-center justify-between h-[72px]"><a href="#home" class="font-extrabold text-xl tracking-tight">aravinth<span class="text-[#294878]">.</span></a><nav class="hidden md:flex gap-8 text-sm font-medium" aria-label="Main navigation"><a class="navlink" href="#about">About</a><a class="navlink" href="#skills">Skills</a><a class="navlink" href="#experience">Experience</a><a class="navlink" href="#contact">Contact</a></nav><a href="mailto:aravinthatr12@gmail.com" class="hidden md:inline-flex bg-[#294878] text-white rounded-lg px-5 py-3 text-sm font-semibold hover:bg-slate-800">Let's talk ↗</a><button id="menuButton" class="md:hidden p-2" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNav"><i data-lucide="menu"></i></button></div><nav id="mobileNav" class="hidden md:hidden wrap pb-5 space-y-3" aria-label="Mobile navigation"><a class="block" href="#about">About</a><a class="block" href="#skills">Skills</a><a class="block" href="#experience">Experience</a><a class="block" href="#contact">Contact</a></nav></header>
-<main id="home"><section class="wrap grid md:grid-cols-[1.3fr_1fr] gap-10 items-center py-20 md:py-28"><div><p class="eyebrow mb-5">Hello, I'm Aravinth</p><h1 class="text-5xl md:text-7xl font-extrabold tracking-[-.06em] leading-[1.08]">Building digital<br>experiences<span class="text-[#294878]">.</span></h1><p class="mt-6 text-xl font-semibold">Aravinth A.M — Full-Stack Developer</p><p class="mt-4 text-slate-600 leading-relaxed max-w-lg">I build responsive websites, scalable web applications and reliable backend systems, turning business ideas into practical digital products.</p><div class="flex flex-wrap gap-3 mt-8"><a href="#experience" class="bg-[#294878] text-white px-6 py-3 rounded-lg font-semibold hover:bg-slate-800">Explore my work ↓</a><a href="#contact" class="border border-slate-300 px-6 py-3 rounded-lg font-semibold hover:bg-white">Get in touch</a></div><div id="heroSocial" class="flex gap-5 mt-8 text-slate-600"></div></div><div class="hero-art rounded-3xl p-8 min-h-[330px] flex items-center justify-center"><div class="relative w-full max-w-sm bg-[#172331] rounded-xl shadow-2xl p-6 text-slate-200 font-mono text-sm"><div class="flex gap-2 mb-7"><span class="w-3 h-3 rounded-full bg-red-400"></span><span class="w-3 h-3 rounded-full bg-amber-300"></span><span class="w-3 h-3 rounded-full bg-green-400"></span></div><p class="text-slate-400 mb-3">// A little about me</p><p><span class="text-blue-300">const</span> developer = {</p><p class="pl-5">name: <span class="text-emerald-300">'Aravinth'</span>,</p><p class="pl-5">role: <span class="text-emerald-300">'Full Stack'</span>,</p><p class="pl-5">passion: <span class="text-emerald-300">'Building products'</span>,</p><p class="pl-5">learning: <span class="text-blue-300">true</span></p><p>};</p></div></div></section>
-<section id="about" class="wrap py-16 border-t border-slate-200 reveal"><div class="grid md:grid-cols-[1fr_2fr] gap-6"><div><p class="eyebrow">01 / About</p><h2 class="text-3xl font-extrabold mt-3">A bit about me.</h2></div><div class="text-slate-600 leading-relaxed space-y-4"><p>I'm a full-stack developer passionate about creating functional, accessible and maintainable web applications. I work across frontend development, backend APIs, databases and deployment.</p><p>From building user interfaces to integrating payment gateways and managing VPS infrastructure, I enjoy taking projects from concept to production.</p><p class="flex items-center gap-2 text-sm"><i data-lucide="map-pin" class="w-4"></i> Tamil Nadu, India</p></div></div></section>
-<section id="skills" class="wrap py-16 border-t border-slate-200 reveal"><p class="eyebrow">02 / Toolkit</p><h2 class="text-3xl md:text-4xl font-extrabold mt-3">Technical skills.</h2><p class="text-slate-600 mt-3">Technologies and tools I work with.</p><div id="skillGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-8"></div></section>
-<section id="experience" class="wrap py-16 border-t border-slate-200"><p class="eyebrow">03 / Career</p><h2 class="text-3xl md:text-4xl font-extrabold mt-3">Experience & projects.</h2><p class="text-slate-600 mt-3">My professional journey and selected work.</p><div id="experienceList" class="space-y-6 mt-9"></div></section>
-<section id="contact" class="wrap py-16 reveal"><div class="bg-[#172331] text-white rounded-3xl p-8 md:p-14 grid md:grid-cols-2 gap-8"><div><p class="eyebrow !text-blue-200">04 / Contact</p><h2 class="text-4xl md:text-5xl font-extrabold mt-4 tracking-tight">Let's build something together.</h2><p class="text-slate-300 mt-5 leading-relaxed">Have a project, collaboration or job opportunity? I'd love to hear from you.</p></div><div id="contactLinks" class="grid gap-3 content-center"></div></div></section></main><footer class="wrap py-7 border-t border-slate-200 flex flex-wrap justify-between gap-3 text-sm text-slate-500"><span>© <span id="year"></span> Aravinth A.M</span><a href="#home">Back to top ↑</a></footer>
-<script>
-// EDIT YOUR DETAILS HERE. example.com links and phone are placeholders.
-const profile={email:'aravinthatr12@gmail.com',phone:'+91 00000 00000',linkedin:'https://example.com/linkedin',github:'https://example.com/github'};
-const skills=[{title:'Frontend',icon:'layout-template',items:[['HTML / CSS','code'],['JavaScript','file-code'],['React','atom'],['Next.js','triangle'],['Tailwind CSS','wind']]},{title:'Backend',icon:'server',items:[['Laravel','layers'],['Node.js','hexagon'],['Express.js','route'],['REST APIs','braces']]},{title:'Database',icon:'database',items:[['MySQL','database']]},{title:'Version control',icon:'git-branch',items:[['Git','git-branch'],['GitHub','github']]},{title:'Deployment & DevOps',icon:'cloud',items:[['VPS Management','server'],['Nginx / Apache','network'],['Linux','terminal']]},{title:'Third-party integrations',icon:'plug',items:[['Razorpay','credit-card'],['Payment APIs','wallet'],['External APIs','plug']]}];
-// Replace sample project titles, descriptions and URLs with verified work.
-const experiences=[{type:'Full-time',role:'Full-Stack Developer',company:'W3vjtech Private Limited',date:'July 2025 – Present',url:'https://example.com/w3vjtech',desc:'Developing and maintaining web applications, integrating APIs and supporting production deployments.',projects:[{name:'Business Management Portal',desc:'A responsive dashboard for managing business operations and customer data.',stack:'React · Laravel · MySQL',url:'https://example.com/business-portal'},{name:'Online Learning Platform',desc:'A digital learning experience with course management and payment integration.',stack:'Laravel · MySQL · Razorpay',url:'https://example.com/learning'}]},{type:'Freelance',role:'Freelance Full-Stack Developer',company:'Zeit Digital Agency',date:'February 2025 – Present',url:'https://thezeit.in',desc:'Building websites and custom digital solutions for businesses, from initial requirements to deployment.',projects:[{name:'Agency Website',desc:'A modern digital agency website with responsive layouts and SEO-friendly pages.',stack:'Next.js · Tailwind CSS',url:'https://thezeit.in'},{name:'Client Business Website',desc:'A custom website designed to showcase services and generate enquiries.',stack:'Next.js · JavaScript',url:'https://example.com/client-website'}]},{type:'Internship',role:'Frontend Developer Intern',company:'Altrai Technology',date:'November 2024 – May 2025',url:'https://example.com/altrai',desc:'Worked on frontend components, responsive layouts and API integration while collaborating with a development team.',projects:[{name:'Analytics Dashboard',desc:'A sample dashboard with reusable components and data visualisation.',stack:'React · CSS',url:'https://example.com/analytics'},{name:'Product Landing Page',desc:'A responsive landing page focused on usability and clear content hierarchy.',stack:'HTML · CSS · JavaScript',url:'https://example.com/landing'}]}];
-const icon=n=>`<i data-lucide="${n}" class="w-5 h-5"></i>`;
-document.querySelector('#skillGrid').innerHTML=skills.map(s=>`<article class="panel p-6"><div class="flex items-center gap-3 text-[#294878]">${icon(s.icon)}<h3 class="font-bold text-slate-800">${s.title}</h3></div><div class="flex flex-wrap gap-2 mt-5">${s.items.map(([name,i])=>`<span class="chip">${icon(i)}${name}</span>`).join('')}</div></article>`).join('');
-document.querySelector('#experienceList').innerHTML=experiences.map(e=>`<article class="panel p-6 md:p-8 reveal"><div class="flex flex-wrap justify-between gap-4"><div><span class="text-xs uppercase tracking-widest font-bold text-[#294878]">${e.type}</span><h3 class="text-2xl font-extrabold mt-2">${e.role}</h3><a class="inline-flex items-center gap-2 textlink text-slate-600 mt-2" href="${e.url}" target="_blank" rel="noopener noreferrer">${e.company} ${icon('external-link')}</a></div><span class="text-sm text-slate-500 flex items-center gap-2 self-start">${icon('calendar-days')}${e.date}</span></div><p class="text-slate-600 mt-5">${e.desc}</p><p class="eyebrow mt-7 mb-3">Selected projects</p><div class="grid md:grid-cols-2 gap-4">${e.projects.map(p=>`<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project block border border-slate-200 rounded-xl p-5 bg-slate-50"><div class="flex justify-between gap-3"><h4 class="font-bold">${p.name}</h4>${icon('arrow-up-right')}</div><p class="text-sm text-slate-600 mt-3 leading-relaxed">${p.desc}</p><p class="text-xs font-semibold text-[#294878] mt-4">${p.stack}</p><span class="text-xs text-slate-500 block mt-3">View live project ↗</span></a>`).join('')}</div></article>`).join('');
-const contacts=[['Email',profile.email,'mailto:'+profile.email,'mail'],['Phone',profile.phone,'tel:'+profile.phone.replace(/\s/g,''),'phone'],['LinkedIn','Connect on LinkedIn',profile.linkedin,'linkedin'],['GitHub','Explore my repositories',profile.github,'github']];
-document.querySelector('#heroSocial').innerHTML=contacts.map(([label,value,url,i])=>`<a href="${url}" aria-label="${label}" ${url.startsWith('https')?'target="_blank" rel="noopener noreferrer"':''}>${icon(i)}</a>`).join('');
-document.querySelector('#contactLinks').innerHTML=contacts.map(([label,value,url,i])=>`<a href="${url}" ${url.startsWith('https')?'target="_blank" rel="noopener noreferrer"':''} class="flex items-center gap-4 border border-white/15 rounded-xl p-4 hover:bg-white/10">${icon(i)}<span class="flex-1 min-w-0"><span class="block text-xs text-slate-400">${label}</span><span class="block break-words text-sm">${value}</span></span>${icon('arrow-up-right')}</a>`).join('');
-document.querySelector('#year').textContent=new Date().getFullYear();const btn=document.querySelector('#menuButton'),nav=document.querySelector('#mobileNav');function closeMenu(){nav.classList.add('hidden');btn.setAttribute('aria-expanded','false')}btn.addEventListener('click',()=>{const hidden=nav.classList.toggle('hidden');btn.setAttribute('aria-expanded',String(!hidden))});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});if(window.lucide)lucide.createIcons();if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');observer.unobserve(e.target)}}),{threshold:.05});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));document.documentElement.classList.add('js')}
-</script></body></html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Aravinth A.M — Full-stack developer portfolio">
+
+    <title>Aravinth A.M | Full-Stack Developer</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap');
+
+        :root {
+            --ink: #172331;
+            --muted: #647181;
+            --blue: #294878;
+            --paper: #f8f8f4;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: Manrope, sans-serif;
+        }
+
+        a,
+        button {
+            transition: all .2s;
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid #789ac9;
+            outline-offset: 4px;
+        }
+
+        .wrap {
+            max-width: 1120px;
+            margin: auto;
+            padding-inline: 24px;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--blue);
+        }
+
+        .panel {
+            background: white;
+            border: 1px solid #e1e5e8;
+            border-radius: 18px;
+        }
+
+        .chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 12px;
+            border: 1px solid #e3e7eb;
+            border-radius: 9px;
+            font-size: 14px;
+            background: #fafbfc;
+        }
+
+        .chip svg {
+            width: 17px;
+            height: 17px;
+            color: var(--blue);
+        }
+
+        .project:hover {
+            border-color: #8da4c1;
+            transform: translateY(-3px);
+        }
+
+        .navlink:hover,
+        .textlink:hover {
+            color: #294878;
+            text-decoration: underline;
+            text-underline-offset: 5px;
+        }
+
+        .hero-art {
+            background: radial-gradient(circle at 85% 15%, #e1e9f3, transparent 55%), #edf0f3;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-art:before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(#2948780c 1px, transparent 1px),
+                linear-gradient(90deg, #2948780c 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        .reveal {
+            transition: opacity .55s, transform .55s;
+        }
+
+        .js .reveal:not(.shown) {
+            opacity: 0;
+            transform: translateY(16px);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            .reveal {
+                transition: none !important;
+            }
+
+            .js .reveal:not(.shown) {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-[#f8f8f4]/95 backdrop-blur border-b border-slate-200">
+        <div class="wrap flex items-center justify-between h-[72px]">
+            <a href="#home" class="font-extrabold text-xl tracking-tight">
+                aravinth<span class="text-[#294878]">.</span>a<span class="text-[#294878]">.</span>m
+            </a>
+
+            <nav class="hidden md:flex gap-8 text-sm font-medium" aria-label="Main navigation">
+                <a class="navlink" href="#about">About</a>
+                <a class="navlink" href="#skills">Skills</a>
+                <a class="navlink" href="#experience">Experience</a>
+                <a class="navlink" href="#contact">Contact</a>
+            </nav>
+
+            <a href="mailto:aravinthatr12@gmail.com" class="hidden md:inline-flex bg-[#294878] text-white rounded-lg px-5 py-3 text-sm font-semibold hover:bg-slate-800">
+                Let's talk ↗
+            </a>
+
+            <button id="menuButton" class="md:hidden p-2" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNav">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+
+        <nav id="mobileNav" class="hidden md:hidden wrap pb-5 space-y-3" aria-label="Mobile navigation">
+            <a class="block" href="#about">About</a>
+            <a class="block" href="#skills">Skills</a>
+            <a class="block" href="#experience">Experience</a>
+            <a class="block" href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <!-- Hero -->
+        <section class="wrap grid md:grid-cols-[1.3fr_1fr] gap-10 items-center py-20 md:py-28">
+            <div>
+                <p class="eyebrow mb-5">Hello, I'm Aravinth</p>
+
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-[-.06em] leading-[1.08]">
+                    Building digital<br>experiences<span class="text-[#294878]">.</span>
+                </h1>
+
+                <p class="mt-6 text-xl font-semibold">Aravinth A.M — Full-Stack Developer</p>
+                <p class="mt-4 text-slate-600 leading-relaxed max-w-lg">
+                    I build responsive websites, scalable web applications and reliable backend systems, turning business ideas into practical digital products.
+                </p>
+
+                <div class="flex flex-wrap gap-3 mt-8">
+                    <a href="#experience" class="bg-[#294878] text-white px-6 py-3 rounded-lg font-semibold hover:bg-slate-800">
+                        Explore my work ↓
+                    </a>
+                    <a href="#contact" class="border border-slate-300 px-6 py-3 rounded-lg font-semibold hover:bg-white">
+                        Get in touch
+                    </a>
+                </div>
+
+                <div id="heroSocial" class="flex gap-5 mt-8 text-slate-600"></div>
+            </div>
+
+            <div class="hero-art rounded-3xl p-8 min-h-[330px] flex items-center justify-center">
+                <div class="relative w-full max-w-sm bg-[#172331] rounded-xl shadow-2xl p-6 text-slate-200 font-mono text-sm">
+                    <div class="flex gap-2 mb-7">
+                        <span class="w-3 h-3 rounded-full bg-red-400"></span>
+                        <span class="w-3 h-3 rounded-full bg-amber-300"></span>
+                        <span class="w-3 h-3 rounded-full bg-green-400"></span>
+                    </div>
+
+                    <p class="text-slate-400 mb-3">// A little about me</p>
+                    <p><span class="text-blue-300">const</span> developer = {</p>
+                    <p class="pl-5">name: <span class="text-emerald-300">'Aravinth A.M'</span>,</p>
+                    <p class="pl-5">role: <span class="text-emerald-300">'Full Stack Developer'</span>,</p>
+                    <!-- <p class="pl-5">passion: <span class="text-emerald-300">'Building products'</span>,</p> -->
+                    <p class="pl-5">learning: <span class="text-blue-300">true</span></p>
+                    <p>};</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="wrap py-16 border-t border-slate-200 reveal">
+            <div class="grid md:grid-cols-[1fr_2fr] gap-6">
+                <div>
+                    <p class="eyebrow">01 / About</p>
+                    <h2 class="text-3xl font-extrabold mt-3">A bit about me.</h2>
+                </div>
+
+                <div class="text-slate-600 leading-relaxed space-y-4">
+                    <p>I'm a full-stack developer passionate about creating functional, accessible and maintainable web applications. I work across frontend development, backend APIs, databases and deployment.</p>
+                    <p>From building user interfaces to integrating payment gateways and managing VPS infrastructure, I enjoy taking projects from concept to production.</p>
+                    <p class="flex items-center gap-2 text-sm">
+                        <i data-lucide="map-pin" class="w-4"></i>
+                        Attur, Salem
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="wrap py-16 border-t border-slate-200 reveal">
+            <p class="eyebrow">02 / Toolkit</p>
+            <h2 class="text-3xl md:text-4xl font-extrabold mt-3">Technical skills.</h2>
+            <p class="text-slate-600 mt-3">Technologies and tools I work with.</p>
+
+            <div id="skillGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-8"></div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="wrap py-16 border-t border-slate-200">
+            <p class="eyebrow">03 / Career</p>
+            <h2 class="text-3xl md:text-4xl font-extrabold mt-3">Experience & projects.</h2>
+            <p class="text-slate-600 mt-3">My professional journey and selected work.</p>
+
+            <div id="experienceList" class="space-y-6 mt-9"></div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="wrap py-16 reveal">
+            <div class="bg-[#172331] text-white rounded-3xl p-8 md:p-14 grid md:grid-cols-2 gap-8">
+                <div>
+                    <p class="eyebrow !text-blue-200">04 / Contact</p>
+                    <h2 class="text-4xl md:text-5xl font-extrabold mt-4 tracking-tight">
+                        Let's build something together.
+                    </h2>
+                    <p class="text-slate-300 mt-5 leading-relaxed">
+                        Have a project, collaboration or job opportunity? I'd love to hear from you.
+                    </p>
+                </div>
+
+                <div id="contactLinks" class="grid gap-3 content-center"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="wrap py-7 border-t border-slate-200 flex flex-wrap justify-between gap-3 text-sm text-slate-500">
+        <span>© <span id="year"></span> Aravinth A.M</span>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+    <script>
+        // EDIT YOUR DETAILS HERE. example.com links and phone are placeholders.
+        const profile = {
+            email: 'aravinthatr12@gmail.com',
+            phone: '+91 77082 41659',
+            linkedin: 'https://linkedin.com/in/aravinth-am',
+            github: 'https://github.com/aravinth1232'
+        };
+
+        const skills = [
+            {
+                title: 'Frontend',
+                icon: 'layout-template',
+                items: [
+                    ['HTML / CSS', 'code'],
+                    ['JavaScript', 'file-code'],
+                    ['React', 'atom'],
+                    ['Next.js', 'triangle'],
+                    ['Tailwind CSS', 'wind']
+                ]
+            },
+            {
+                title: 'Backend',
+                icon: 'server',
+                items: [
+                    ['Laravel', 'layers'],
+                    ['Node.js', 'hexagon'],
+                    ['Express.js', 'route'],
+                    ['REST APIs', 'braces']
+                ]
+            },
+            {
+                title: 'Database',
+                icon: 'database',
+                items: [['MySQL', 'database']]
+            },
+            {
+                title: 'Version control',
+                icon: 'git-branch',
+                items: [
+                    ['Git', 'git-branch'],
+                    ['GitHub', 'github']
+                ]
+            },
+            {
+                title: 'Deployment & DevOps',
+                icon: 'cloud',
+                items: [
+                    ['VPS Management', 'server'],
+                    ['Nginx / Apache', 'network'],
+                    ['Linux', 'terminal']
+                ]
+            },
+            {
+                title: 'Third-party integrations',
+                icon: 'plug',
+                items: [
+                    ['Razorpay', 'credit-card'],
+                    ['Payment APIs', 'wallet'],
+                    ['External APIs', 'plug']
+                ]
+            }
+        ];
+
+        // Replace sample project titles, descriptions and URLs with verified work.
+        const experiences = [
+             {
+                type: 'Freelance',
+                role: 'Freelance Full-Stack Developer',
+                company: 'Zeit Digital Agency',
+                date: 'February 2025 – Present',
+                url: 'https://thezeit.in',
+                desc: 'Building websites and custom digital solutions for businesses, from initial requirements to deployment.',
+                projects: [
+                    {
+                        name: 'Agency Website',
+                        desc: 'A modern digital agency website with responsive layouts and SEO-friendly pages.',
+                        stack: 'Next.js · Tailwind CSS',
+                        url: 'https://thezeit.in'
+                    },
+
+                ]
+            },
+            {
+                type: 'Full-time',
+                role: 'Full-Stack Developer',
+                company: 'W3vjtech Private Limited',
+                date: 'July 2025 - Present',
+                url: 'https://w3vjtech.com',
+                desc: 'Developing and maintaining web applications, integrating APIs and supporting production deployments.',
+                projects: [
+                    
+                ]
+            },
+           
+            {
+                type: 'Internship',
+                role: 'Frontend Developer Intern',
+                company: 'Altrai Technologies Private Limited',
+                date: 'November 2024 - May 2025',
+                url: 'https://altrai.in',
+                desc: 'Worked on frontend components, responsive layouts and API integration while collaborating with a development team.',
+                projects: [
+                    {
+                        name: 'Koiz Business Website',
+                        desc: 'A responsive business website with modern design and interactive elements.',
+                        stack: 'React · CSS',
+                        url: 'https://koiz-2-0.vercel.app/'
+                    },
+                    
+                ]
+            }
+        ];
+
+        const icon = n => `<i data-lucide="${n}" class="w-5 h-5"></i>`;
+
+        document.querySelector('#skillGrid').innerHTML = skills.map(s =>
+            `<article class="panel p-6">
+                <div class="flex items-center gap-3 text-[#294878]">
+                    ${icon(s.icon)}
+                    <h3 class="font-bold text-slate-800">${s.title}</h3>
+                </div>
+                <div class="flex flex-wrap gap-2 mt-5">
+                    ${s.items.map(([name, i]) =>
+                        `<span class="chip">${icon(i)}${name}</span>`
+                    ).join('')}
+                </div>
+            </article>`
+        ).join('');
+
+        document.querySelector('#experienceList').innerHTML = experiences.map(e =>
+            `<article class="panel p-6 md:p-8 reveal">
+                <div class="flex flex-wrap justify-between gap-4">
+                    <div>
+                        <span class="text-xs uppercase tracking-widest font-bold text-[#294878]">${e.type}</span>
+                        <h3 class="text-2xl font-extrabold mt-2">${e.role}</h3>
+                        <a class="inline-flex items-center gap-2 textlink text-slate-600 mt-2" href="${e.url}" target="_blank" rel="noopener noreferrer">
+                            ${e.company} ${icon('external-link')}
+                        </a>
+                    </div>
+                    <span class="text-sm text-slate-500 flex items-center gap-2 self-start">
+                        ${icon('calendar-days')}
+                        ${e.date}
+                    </span>
+                </div>
+
+                <p class="text-slate-600 mt-5">${e.desc}</p>
+
+                ${e.projects.length ? `<p class="eyebrow mt-7 mb-3">Selected projects</p>` : ''}
+                <div class="grid md:grid-cols-2 gap-4">
+                    ${e.projects.map(p =>
+                        `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project block border border-slate-200 rounded-xl p-5 bg-slate-50">
+                            <div class="flex justify-between gap-3">
+                                <h4 class="font-bold">${p.name}</h4>
+                                ${icon('arrow-up-right')}
+                            </div>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">${p.desc}</p>
+                            <p class="text-xs font-semibold text-[#294878] mt-4">${p.stack}</p>
+                            <span class="text-xs text-slate-500 block mt-3">View live project ↗</span>
+                        </a>`
+                    ).join('')}
+                </div>
+            </article>`
+        ).join('');
+
+        const contacts = [
+            ['Email', profile.email, 'mailto:' + profile.email, 'mail'],
+            ['Phone', profile.phone, 'tel:' + profile.phone.replace(/\s/g, ''), 'phone'],
+            ['LinkedIn', 'Connect on LinkedIn', profile.linkedin, 'linkedin'],
+            ['GitHub', 'Explore my repositories', profile.github, 'github']
+        ];
+
+        document.querySelector('#heroSocial').innerHTML = contacts.map(([label, value, url, i]) =>
+            `<a href="${url}" aria-label="${label}" ${url.startsWith('https') ? 'target="_blank" rel="noopener noreferrer"' : ''}>
+                ${icon(i)}
+            </a>`
+        ).join('');
+
+        document.querySelector('#contactLinks').innerHTML = contacts.map(([label, value, url, i]) =>
+            `<a href="${url}" ${url.startsWith('https') ? 'target="_blank" rel="noopener noreferrer"' : ''} class="flex items-center gap-4 border border-white/15 rounded-xl p-4 hover:bg-white/10">
+                ${icon(i)}
+                <span class="flex-1 min-w-0">
+                    <span class="block text-xs text-slate-400">${label}</span>
+                    <span class="block break-words text-sm">${value}</span>
+                </span>
+                ${icon('arrow-up-right')}
+            </a>`
+        ).join('');
+
+        document.querySelector('#year').textContent = new Date().getFullYear();
+
+        const btn = document.querySelector('#menuButton');
+        const nav = document.querySelector('#mobileNav');
+
+        function closeMenu() {
+            nav.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+        }
+
+        btn.addEventListener('click', () => {
+            const hidden = nav.classList.toggle('hidden');
+            btn.setAttribute('aria-expanded', String(!hidden));
+        });
+
+        nav.querySelectorAll('a').forEach(a =>
+            a.addEventListener('click', closeMenu)
+        );
+
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') {
+                closeMenu();
+            }
+        });
+
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(entries =>
+                entries.forEach(e => {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('shown');
+                        observer.unobserve(e.target);
+                    }
+                }),
+                { threshold: .05 }
+            );
+
+            document.querySelectorAll('.reveal').forEach(e =>
+                observer.observe(e)
+            );
+
+            document.documentElement.classList.add('js');
+        }
+    </script>
+</body>
+
+</html>
